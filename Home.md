@@ -25,7 +25,7 @@ _OpenOdin_ offers a way to deal with data in an user-respecting way while allowi
 <a name="whatapps" />
 
 ## Are there any applications already making use of OpenOdin ?
-The _OpenOdin_ webchat is currently the main use case. In this browser-based chat data is modelled around chat rooms, participants and messages all of which have clearly defined data policies via explicit user allowances (data licensing).
+The _OpenOdin_ webchat is currently the main use case. In this browser-based chat data is modelled around rooms, participants and messages all of which have clearly defined data policies via explicit user allowances (data licensing).
 
 <a name="whatdatawallet" />
 
