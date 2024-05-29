@@ -6,18 +6,18 @@ This is a step-by-step guide on how to build and run _OpenOdin_ server and _webc
 
 ## How to build and load OpenOdin Data Wallet browser extension
 
-```
+```sh
 git clone https://github.com/OpenOdin/datawallet.git
 cd datawallet
 npm i
 ```
 
 ### Firefox
-```
+```sh
 npm run build-firefox
 ```
 
 ### Chrome
-```
+```sh
 npm run build-chrome
 ```
