@@ -5,3 +5,19 @@ This is a step-by-step guide on how to build and run _OpenOdin_ server and _webc
 ## How to build and run OpenOdin webchat
 
 ## How to build and load OpenOdin Data Wallet browser extension
+
+```
+git clone https://github.com/OpenOdin/datawallet.git
+cd datawallet
+npm i
+```
+
+### Firefox
+```
+npm run build-firefox
+```
+
+### Chrome
+```
+npm run build-chrome
+```
