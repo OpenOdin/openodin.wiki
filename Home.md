@@ -5,6 +5,7 @@
 3. <a href="#whatproblem">What problem does OpenOdin solve ?</a>
 4. <a href="#whatapps">Are there any applications already making use of OpenOdin ?</a>
 5. <a href="#whatdatawallet">What is OpenOdin data wallet ?</a>
+6. <a href="#where">Where to start with OpenOdin experimentation and development ?</a>
 
 <a name="whatis" />
 
@@ -26,9 +27,15 @@ _OpenOdin_ offers a way to deal with data in an user-respecting way while allowi
 
 ## Are there any applications already making use of OpenOdin ?
 The _OpenOdin_ webchat is currently the main use case. In this browser-based chat data is modelled around rooms, participants and messages all of which have clearly defined data policies via explicit user allowances (data licensing).
+For developers and enthusiasts, please check the [How To](https://github.com/OpenOdin/openodin/wiki/How-to-use) guide for more information.
 
 <a name="whatdatawallet" />
 
 ## What is OpenOdin Data Wallet ?
 _OpenOdin_ data wallet is a browser extension for _Mozilla Firefox_ and _Google Chrome_ that acts as a trusted authorization mechanism in which users can manage unique accounts and their respective user profiles.
 
+
+<a name="where" />
+
+## Where to start with OpenOdin experimentation and development ?
+The [How to use](https://github.com/OpenOdin/openodin/wiki/How-to-use) section contains a set of step-by-step instructions on how to build and run _OpenOdin_ locally.
