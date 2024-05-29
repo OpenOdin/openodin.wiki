@@ -1,1 +1,1 @@
-Visit https://openodin.com/
+Visit [openodin.com](https://openodin.com/)
