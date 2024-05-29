@@ -3,6 +3,20 @@ This is a step-by-step guide on how to build and run _OpenOdin_ server and _webc
 ## How to build and run OpenOdin server
 
 ## How to build and run OpenOdin webchat
+```sh
+git clone https://github.com/OpenOdin/webchat.git
+cd webchat
+npm i
+npm run release
+```
+
+The application files are placed in the `./dist` directory.  Place an applicable `app.json` file into `./dist`. Then start the local server:  
+```sh
+./serve.sh
+```
+
+Browse to `http://localhost:8000`, replacing `localhost` with your own address, if applicable.
+
 
 ## How to build and load OpenOdin Data Wallet browser extension
 
