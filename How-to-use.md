@@ -7,7 +7,7 @@ This is a step-by-step guide on how to build and run _OpenOdin_ server and _webc
 git clone https://github.com/OpenOdin/webchat.git
 cd webchat
 npm i
-npm run release
+npm run build
 ```
 
 The application files are placed in the `./dist` directory.  Place an applicable `app.json` file into `./dist`. Then start the local server:  
