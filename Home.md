@@ -1,4 +1,6 @@
-![open-odin-logo-small](https://github.com/OpenOdin/openodin/assets/697226/9ed0afee-13de-4d61-ac7f-a1cd69f929fb)
+<img src="https://github.com/OpenOdin/openodin/assets/697226/f919adda-7279-42ba-be27-ad18e281934f" width="60%">
+<br />
+
 
 1. <a href="#whatis">What is OpenOdin ?</a>
 2. <a href="#whatfor">What is OpenOdin for ?</a>
