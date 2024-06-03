@@ -1,6 +1,33 @@
 This is a step-by-step guide on how to build and run _OpenOdin_ server and _webchat_ locally, as well as how to build and load the _Data Wallet_ extension in developer mode directly in your browser.
 
 ## How to build and run OpenOdin server
+```sh
+git clone https://github.com/OpenOdin/server
+cd server
+npm i
+npm run keygen
+npm run server
+```
+
+Take note of the public server key by reading the console output after running the server. In the following example, the public server key is `fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446`:
+```
+[...]
+2024-06-03T13:51:56 [ℹ INFO ] Initializing...
+2024-06-03T13:51:57 [ℹ INFO ] PublicKey: fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446
+2024-06-03T13:51:58 [✓ ACED ] Connected to storage
+```
+
+Alternatively, read the value of the `publicKey` in _keyfile.json_.
+```sh
+grep "publicKey" keyfile.json
+```
+
+Example output:
+```
+        "publicKey": "fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446",
+```
+
+
 
 ## How to build and run OpenOdin webchat
 ```sh
