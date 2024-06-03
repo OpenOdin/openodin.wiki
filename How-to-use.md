@@ -1,6 +1,8 @@
 This is a step-by-step guide on how to build and run _OpenOdin_ server and _webchat_ locally, as well as how to build and load the _Data Wallet_ extension in developer mode directly in your browser.
 
 ## How to build and run OpenOdin server
+
+### Build and run
 ```sh
 git clone https://github.com/OpenOdin/server
 cd server
@@ -9,7 +11,8 @@ npm run keygen
 npm run server
 ```
 
-Take note of the public server key by reading the console output after running the server. In the following example, the public server key is `fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446`:
+### Server information
+Take note of the public server key for later use by reading the console output after running the server. In the following example, the public server key is `fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446`:
 ```
 [...]
 2024-06-03T13:51:56 [ℹ INFO ] Initializing...
@@ -28,7 +31,6 @@ Example output:
 ```
 
 
-
 ## How to build and run OpenOdin webchat
 ```sh
 git clone https://github.com/OpenOdin/webchat.git
@@ -37,7 +39,10 @@ npm i
 npm run release
 ```
 
-The application files are placed in the `./dist` directory.  Place an applicable `app.json` file into `./dist`. Then start the local server:  
+The application files are placed in the `./dist` directory.  Place an applicable `app.json` file into `./dist`.  
+As starting reference, take the `conf-release/app.json` file. Then, edit all the occurrences of `jumpPeerPublicKey` and `serverPublicKey` to match the _OpenOdin server_ (`fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446` in the example`).
+
+After configuring the `app.json` and placing it in the `./dist` directory, start the local server:  
 ```sh
 ./serve.sh
 ```
