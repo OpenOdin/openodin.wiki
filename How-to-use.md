@@ -39,9 +39,8 @@ npm i
 npm run release
 ```
 
-As starting reference, take the `conf-release/app.json` configuration file. Then, edit all the occurrences of `jumpPeerPublicKey` and `serverPublicKey` to match the _OpenOdin server_ to be connected to (`fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446` in the example).  
-Application files are placed in the `./dist` directory.  
-Place an applicable `app.json` file into `./dist` before continuing.
+For reference, take the `conf-release/app.json` configuration file as starting point. Then, edit all the occurrences of `jumpPeerPublicKey` and `serverPublicKey` to match the _OpenOdin server_ to be connected to (`fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446` in the example).  
+Place the `app.json` configuration in the `./dist` directory.  
 
 After setting up the initial configuration, start the local server:  
 ```sh
