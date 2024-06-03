@@ -84,7 +84,18 @@ Make sure _Developer mode_ is **active**.
 
 
 
-**Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory. Then **press** _Select folder_ to confirm.
+**Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory. Then **press** _Select folder_ button to confirm.
 
 ![03_load-unpacked](https://github.com/OpenOdin/openodin/assets/697226/76a7b77e-5e97-45d4-9620-588116f03218)
 
+
+The extension should be loaded now.  
+Enter extension _Details_ by clicking on the button from the _Extensions_ window, then toggle the _Pin to toolbar_ option for easier access to the _DataWallet_.
+
+![04_pin-to-toolbar](https://github.com/OpenOdin/openodin/assets/697226/cbb5fafd-ecf5-4138-8f57-b915341021cc)
+
+
+
+Alternatively, access the extension from the browser toolbar by clicking the puzzle icon. Clicking the **pin** icon adds the extension to the toolbar.
+
+![05_pin-extension](https://github.com/OpenOdin/openodin/assets/697226/1c7b7fc7-2321-4865-819a-d64ee227c0b7)
