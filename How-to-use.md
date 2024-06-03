@@ -42,7 +42,7 @@ npm run release
 The application files are placed in the `./dist` directory.  Place an applicable `app.json` file into `./dist`.  
 As starting reference, take the `conf-release/app.json` file. Then, edit all the occurrences of `jumpPeerPublicKey` and `serverPublicKey` to match the _OpenOdin server_ (`fca19fbff90906a871af91916814c3b04774ee88f82eb3818059bd5fa48dd446` in the example`).
 
-After configuring the `app.json` and placing it in the `./dist` directory, start the local server:  
+After setting up the initial configuration, start the local server:  
 ```sh
 ./serve.sh
 ```
