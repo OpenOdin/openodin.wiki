@@ -74,14 +74,17 @@ npm run build-chrome
 ### Load
 
 In Chrome, **browse to** _chrome://extensions/_ or access the settings, go to _Extensions_ and select _Manage Extensions_.  
+
 ![01_manage-extensions](https://github.com/OpenOdin/openodin/assets/697226/fd13e998-d3e1-45ec-884d-774a8d7ceebf)
 
 
 Make sure _Developer mode_ is **active**.  
+
 ![02_developer-mode](https://github.com/OpenOdin/openodin/assets/697226/8169a51b-88f4-45cb-8ad3-e9a26a5a3a2b)
 
 
 
 **Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory. Then **press** _Select folder_ to confirm.
+
 ![03_load-unpacked](https://github.com/OpenOdin/openodin/assets/697226/76a7b77e-5e97-45d4-9620-588116f03218)
 
