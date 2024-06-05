@@ -73,7 +73,13 @@ npm run build-chrome
 
 ### Load
 
+The _DataWallet_ are yet to be submitted to the Firefox Browser Add-ons and Chrome Web Store. For now, the extension works in development mode only.
+Check the [Releases](https://github.com/OpenOdin/datawallet/releases) page for ready-to-go packages.
+
 #### Firefox
+
+Either build the extension following the _Build for Firefox_ instructions above, or download and extract the latest version from the [Releases](https://github.com/OpenOdin/datawallet/releases) page: [https://github.com/OpenOdin/datawallet/releases/download/0.3.0/datawallet-firefox.zip](https://github.com/OpenOdin/datawallet/releases/download/0.3.0/datawallet-firefox.zip).
+
 In Firefox, **browse to** _about:addons_ or access the **settings**, then select _Add-ons and themes_.  
 
 ![01_addons](https://github.com/OpenOdin/openodin/assets/697226/b026462a-885b-4ef2-bda0-ae4950af197b)
@@ -82,7 +88,9 @@ In Firefox, **browse to** _about:addons_ or access the **settings**, then select
 
 ![03_debug-addons](https://github.com/OpenOdin/openodin/assets/697226/cdc19a62-e322-4e46-bd31-8085b8379bfe)
 
-A new window will load with a list of _Temporary Extensions_. **Click** the _Load Temporary Add-on_ button, then **browse to** the _DataWallet_ build, located in the `./dist` directory. **Select** the _manifest.json_ file, then **press** the _Open_ button to confirm.
+A new window will load with a list of _Temporary Extensions_.  
+**Click** the _Load Temporary Add-on_ button, then **browse to** the _DataWallet_ build, located in the `./dist` directory, or point to where the downloaded `datawallet-firefox.zip` was extracted.  
+**Select** the _manifest.json_ file, then **press** the _Open_ button to confirm.
 
 ![03_load-temporary-addon](https://github.com/OpenOdin/openodin/assets/697226/9c6c57ff-a1a5-4c3d-9dd7-cc27d104802c)
 
@@ -102,6 +110,9 @@ The extension should now be accessible from the puzzle piece icon directly locat
 
 
 #### Chrome
+
+Either build the extension following the _Build for Chrome_ instructions above, or download and extract the latest version from the [Releases](https://github.com/OpenOdin/datawallet/releases) page: [https://github.com/OpenOdin/datawallet/releases/download/0.3.0/datawallet-chrome.zip](https://github.com/OpenOdin/datawallet/releases/download/0.3.0/datawallet-chrome.zip).
+
 In Chrome, **browse to** _chrome://extensions/_ or access the settings, go to _Extensions_ and select _Manage Extensions_.  
 
 ![01_manage-extensions](https://github.com/OpenOdin/openodin/assets/697226/fd13e998-d3e1-45ec-884d-774a8d7ceebf)
@@ -113,7 +124,8 @@ Make sure _Developer mode_ is **active**.
 
 
 
-**Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory. Then **press** _Select folder_ button to confirm.
+**Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory  or point to where the downloaded `datawallet-chrome.zip` was extracted.  
+Then **press** _Select folder_ button to confirm.
 
 ![03_load-unpacked](https://github.com/OpenOdin/openodin/assets/697226/76a7b77e-5e97-45d4-9620-588116f03218)
 
