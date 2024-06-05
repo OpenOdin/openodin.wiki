@@ -90,7 +90,7 @@ In Firefox, **browse to** _about:addons_ or access the **settings**, then select
 ![03_debug-addons](https://github.com/OpenOdin/openodin/assets/697226/cdc19a62-e322-4e46-bd31-8085b8379bfe)
 
 A new window will load with a list of _Temporary Extensions_.  
-**Click** the _Load Temporary Add-on_ button, then **browse to** the _DataWallet_ build, located in the `./dist` directory, or point to where the downloaded `datawallet-firefox.zip` was extracted.  
+**Click** the _Load Temporary Add-on_ button, then **browse to** the _DataWallet_ build, located in the `./dist` directory, or point to where the downloaded `datawallet-firefox.zip` was extracted to.  
 **Select** the _manifest.json_ file, then **press** the _Open_ button to confirm.
 
 ![03_load-temporary-addon](https://github.com/OpenOdin/openodin/assets/697226/9c6c57ff-a1a5-4c3d-9dd7-cc27d104802c)
@@ -125,7 +125,7 @@ Make sure _Developer mode_ is **active**.
 
 
 
-**Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory  or point to where the downloaded `datawallet-chrome.zip` was extracted.  
+**Click** the _Load unpacked_ button and browse to the _DataWallet_ build, located in the `./dist` directory  or point to where the downloaded `datawallet-chrome.zip` was extracted to.  
 Then **press** _Select folder_ button to confirm.
 
 ![03_load-unpacked](https://github.com/OpenOdin/openodin/assets/697226/76a7b77e-5e97-45d4-9620-588116f03218)
