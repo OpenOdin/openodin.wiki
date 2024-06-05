@@ -54,27 +54,28 @@ Browse to `http://localhost:8000`, replacing `localhost` with your own address, 
 
 
 ## How to build and load OpenOdin Data Wallet browser extension
+The _DataWallet_ extensions for Firefox and Chrome are yet to be submitted to the Firefox Browser Add-ons and Chrome Web Store. For now, the extension works in development mode only.  
+Check the [Releases](https://github.com/OpenOdin/datawallet/releases) page for ready-to-go packages. Otherwise, build it from source code as follows.
 
+### Build
 ```sh
 git clone https://github.com/OpenOdin/datawallet.git
 cd datawallet
 npm i
 ```
 
-### Build for Firefox
+#### Build for Firefox
 ```sh
 npm run build-firefox
 ```
 
-### Build for Chrome
+#### Build for Chrome
 ```sh
 npm run build-chrome
 ```
 
 ### Load
-
-The _DataWallet_ are yet to be submitted to the Firefox Browser Add-ons and Chrome Web Store. For now, the extension works in development mode only.
-Check the [Releases](https://github.com/OpenOdin/datawallet/releases) page for ready-to-go packages.
+Check the [Releases](https://github.com/OpenOdin/datawallet/releases) page for ready-to-go packages for both Firefox and Chrome.
 
 #### Firefox
 
